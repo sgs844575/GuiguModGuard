@@ -1,0 +1,169 @@
+[14:50:32.073] ------------------------------
+[14:50:32.073] MelonLoader v0.5.4 Open-Beta
+[14:50:32.073] OS: Windows 11
+[14:50:32.073] Hash Code: 5710155495053575598991029897571005499999997535310010057525553981005650
+[14:50:32.073] ------------------------------
+[14:50:32.073] Game Type: Il2Cpp
+[14:50:32.073] Game Arch: x64
+[14:50:32.073] ------------------------------
+[14:50:32.073] Core::BasePath = C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b
+[14:50:32.073] Game::BasePath = C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b
+[14:50:32.073] Game::DataPath = C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\guigubahuang_Data
+[14:50:32.073] Game::ApplicationPath = C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\guigubahuang.exe
+
+[14:50:35.392] [WARNING] Failed to Initialize Assets Manager!
+[14:50:35.392] ------------------------------
+[14:50:35.392] Game Name: UNKNOWN
+[14:50:35.392] Game Developer: UNKNOWN
+[14:50:35.393] Unity Version: 2020.3.9f99
+[14:50:35.393] Game Version: 0
+[14:50:35.393] ------------------------------
+[14:50:36.009] Preferences Loaded!
+[14:50:36.075] [Il2CppUnityTls] Patching mono_unity_get_unitytls_interface...
+[14:50:36.075] [Il2CppUnityTls] Patching il2cpp_unity_install_unitytls_interface...
+[14:50:36.153] [Il2CppUnityTls] Calling Il2CppInstallUnityTlsInterface...
+[14:50:36.167] Loading Plugins...
+
+[14:50:36.170] ------------------------------
+[14:50:36.170] No Plugins Loaded!
+[14:50:36.170] ------------------------------
+
+[14:50:37.959] Loading Il2CppAssemblyGenerator...
+[14:50:38.046] Using Dumper Version: 2022.1.0-pre-release.3
+[14:50:38.046] Using Il2CppAssemblyUnhollower Version = 0.4.18.0
+[14:50:38.046] Using Unity Dependencies Version = 2020.3.9
+[14:50:38.046] Using Deobfuscation Regex = null
+[14:50:38.046] Cpp2IL is up to date.
+[14:50:38.046] Il2CppAssemblyUnhollower is up to date.
+[14:50:38.046] UnityDependencies is up to date.
+[14:50:38.046] Checking GameAssembly...
+[14:50:38.592] Assembly is up to date. No Generation Needed.
+
+
+[14:50:38.593] Loading Mods...
+
+[14:50:38.813] ------------------------------
+[14:50:38.813] 2 Mods Loaded
+[14:50:38.813] ------------------------------
+[14:50:38.813] ModGuard Runtime Probe v1.0.0
+[14:50:38.813] by Local Test
+[14:50:38.814] SHA256 Hash: c967d811855c9f64a336829f8fb8876428ab9326ae6919325c44bfd7c2089f48
+[14:50:38.814] ------------------------------
+[14:50:38.814] 鬼谷八荒 MOD 安全检测 v1.0.0
+[14:50:38.814] by Local ModGuard
+[14:50:38.815] SHA256 Hash: 27e411a5e12244a0f0eead1074b92cffa718b8e9f76ae214c522fb8e1265693c
+[14:50:38.815] ------------------------------
+[14:50:38.925] [鬼谷八荒_MOD_安全检测] MOD 安全检测已启动。报告目录：C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\ModGuardReports
+[14:50:38.925] [鬼谷八荒_MOD_安全检测] 启动后将执行运行时静态扫描；MOD 文件变化会自动重扫，也可按 F8 手动扫描。
+[14:50:38.970] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\Mods\GuiguModGuard.Runtime.dll
+[14:50:39.005] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\Mods\GuiguModGuard.RuntimeProbe.dll
+[14:50:39.008] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\GuiguModGuard.Core.dll
+[14:50:39.048] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\Microsoft.Bcl.AsyncInterfaces.dll
+[14:50:39.057] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Buffers.dll
+[14:50:39.063] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Collections.Immutable.dll
+[14:50:39.200] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Memory.dll
+[14:50:39.267] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Numerics.Vectors.dll
+[14:50:39.294] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Reflection.Metadata.dll
+[14:50:40.358] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Runtime.CompilerServices.Unsafe.dll
+[14:50:40.364] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Text.Encodings.Web.dll
+[14:50:40.395] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Text.Json.dll
+[14:50:41.785] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Threading.Tasks.Extensions.dll
+[14:50:41.793] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.ValueTuple.dll
+[14:50:41.801] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\workshop\1468810\123456789
+[14:50:41.838] [鬼谷八荒_MOD_安全检测] [ModGuard] Startup 扫描完成：需要人工复核联网、进程或敏感访问能力；包 15，文件 15，发现 17，联网能力 有。
+[14:50:41.838] [鬼谷八荒_MOD_安全检测] [ModGuard] 报告：C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\ModGuardReports\20261220-145041-803-Startup-b8f0cfbc.json
+[14:50:42.292] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.WebRequest.GetRequestStream：IL Compile Error (unknown location)
+[14:50:42.293] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.WebRequest.GetResponse：IL Compile Error (unknown location)
+[14:50:42.326] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.HttpWebRequest.GetRequestStream：IL Compile Error (unknown location)
+[14:50:42.629] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Send：Object reference not set to an instance of an object
+[14:50:42.629] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Get：Object reference not set to an instance of an object
+[14:50:42.629] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Delete：Object reference not set to an instance of an object
+[14:50:42.629] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Delete：Object reference not set to an instance of an object
+[14:50:42.629] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Head：Object reference not set to an instance of an object
+[14:50:42.629] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Head：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.630] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.631] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:42.807] [鬼谷八荒_MOD_安全检测] [ModGuard] 网络/进程行为钩子已安装 78 个。
+[14:50:42.808] [ModGuard_Runtime_Probe] [RuntimeProbe] Sending harmless example.invalid request to verify ModGuard network hook.
+[14:50:46.395] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.WebRequest.GetRequestStream：IL Compile Error (unknown location)
+[14:50:46.395] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.WebRequest.GetResponse：IL Compile Error (unknown location)
+[14:50:46.397] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.HttpWebRequest.GetRequestStream：IL Compile Error (unknown location)
+[14:50:46.436] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Send：Object reference not set to an instance of an object
+[14:50:46.436] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Get：Object reference not set to an instance of an object
+[14:50:46.436] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Delete：Object reference not set to an instance of an object
+[14:50:46.436] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Delete：Object reference not set to an instance of an object
+[14:50:46.436] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Head：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Head：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.437] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.438] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.438] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.777] [鬼谷八荒_MOD_安全检测] [ModGuard] 网络/进程行为钩子已安装 98 个。
+[14:50:46.896] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.WebRequest.GetRequestStream：IL Compile Error (unknown location)
+[14:50:46.896] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.WebRequest.GetResponse：IL Compile Error (unknown location)
+[14:50:46.898] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 System.Net.HttpWebRequest.GetRequestStream：IL Compile Error (unknown location)
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Send：Object reference not set to an instance of an object
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Get：Object reference not set to an instance of an object
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Delete：Object reference not set to an instance of an object
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Delete：Object reference not set to an instance of an object
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Head：Object reference not set to an instance of an object
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Head：Object reference not set to an instance of an object
+[14:50:46.937] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Put：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.938] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.939] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.939] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:46.939] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 无法钩住 UnityEngine.Networking.UnityWebRequest.Post：Object reference not set to an instance of an object
+[14:50:49.163] [鬼谷八荒_MOD_安全检测] [ModGuard] 检测到 MOD 文件变化/重载，开始运行时重扫。
+[14:50:49.166] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\Mods\GuiguModGuard.Runtime.dll
+[14:50:49.178] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\Mods\GuiguModGuard.RuntimeProbe.dll
+[14:50:49.180] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\Mods\ReloadProbe
+[14:50:49.180] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\GuiguModGuard.Core.dll
+[14:50:49.219] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\Microsoft.Bcl.AsyncInterfaces.dll
+[14:50:49.227] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Buffers.dll
+[14:50:49.234] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Collections.Immutable.dll
+[14:50:49.372] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Memory.dll
+[14:50:49.440] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Numerics.Vectors.dll
+[14:50:49.467] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Reflection.Metadata.dll
+[14:50:50.534] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Runtime.CompilerServices.Unsafe.dll
+[14:50:50.539] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Text.Encodings.Web.dll
+[14:50:50.571] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Text.Json.dll
+[14:50:52.024] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.Threading.Tasks.Extensions.dll
+[14:50:52.032] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\UserLibs\System.ValueTuple.dll
+[14:50:52.039] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\workshop\1468810\123456789
+[14:50:52.040] [鬼谷八荒_MOD_安全检测] [ModGuard] 扫描 MOD 包: C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\workshop\1468810\987654321
+[14:50:52.044] [鬼谷八荒_MOD_安全检测] [ModGuard] Reload 扫描完成：需要人工复核联网、进程或敏感访问能力；包 17，文件 17，发现 19，联网能力 有。
+[14:50:52.044] [鬼谷八荒_MOD_安全检测] [ModGuard] 报告：C:\Users\SystemAdministrator\AppData\Local\Temp\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\ModGuardReports\20261220-145052-039-Reload-de7db5a2.json
+[14:50:52.621] [鬼谷八荒_MOD_安全检测] [WARNING] [ModGuard] 卸载网络钩子失败：IL Compile Error (unknown location)
+[14:50:52.622] [鬼谷八荒_MOD_安全检测] [ModGuard] MOD 安全检测已停止。
+[14:50:52.627] Preferences Saved!

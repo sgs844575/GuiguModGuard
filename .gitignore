@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+**/TestResults/
+release/
+*.user
+*.suo
+*.bak
+*.nupkg
+*.snupkg
+.vs/
+.idea/
+.vscode/
+ModGuardReports/
+ModGuardDesktop.bak-*/

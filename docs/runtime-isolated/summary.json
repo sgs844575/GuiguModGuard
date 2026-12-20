@@ -1,0 +1,16 @@
+{
+    "stage":  "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b",
+    "processId":  9004,
+    "checks":  {
+                   "startupReport":  true,
+                   "reloadReport":  true,
+                   "startupScannedProbe":  true,
+                   "startupScannedWorkshop":  true,
+                   "reloadDetectedUrl":  true,
+                   "reloadDetectedWorkshop":  true,
+                   "networkHookEvent":  true,
+                   "hooksInstalledEvent":  true,
+                   "noThirdPartyModLoaded":  true
+               },
+    "passed":  true
+}

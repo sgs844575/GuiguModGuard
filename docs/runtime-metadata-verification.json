@@ -1,0 +1,121 @@
+{
+  "runtimeDll": "E:\\SteamLibrary\\steamapps\\common\\\u9B3C\u8C37\u516B\u8352\\Mods\\GuiguModGuard.Runtime.dll",
+  "checks": [
+    {
+      "Passed": true,
+      "Name": "Type MelonLoader.MelonBase",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method MelonLoader.MelonBase.OnPreSupportModule",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method MelonLoader.MelonBase.OnApplicationStart",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method MelonLoader.MelonBase.OnUpdate",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method MelonLoader.MelonBase.OnApplicationQuit",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method MelonLoader.MelonMod.OnSceneWasInitialized",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Property MelonLoader.MelonBase.HarmonyInstance",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method UnityEngine.Networking.UnityWebRequest.SendWebRequest",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method UnityEngine.Networking.UnityWebRequest.Get",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method UnityEngine.Networking.UnityWebRequest.Post",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method UnityEngine.Networking.UnityWebRequest.Put",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Type System.Net.Sockets.Socket",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method System.Net.Sockets.Socket.Connect",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method System.Net.Sockets.Socket.Send",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method System.Net.Sockets.Socket.Receive",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Type System.Net.Http.HttpClient",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method System.Net.Http.HttpClient.SendAsync",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method System.Net.Http.HttpClient.GetAsync",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Method System.Net.Http.HttpClient.PostAsync",
+      "Detail": "Found"
+    },
+    {
+      "Passed": true,
+      "Name": "Runtime inherits MelonMod",
+      "Detail": "BaseType=MelonMod"
+    },
+    {
+      "Passed": true,
+      "Name": "Assembly attribute MelonInfoAttribute",
+      "Detail": "CompilationRelaxationsAttribute, RuntimeCompatibilityAttribute, DebuggableAttribute, MelonInfoAttribute, MelonProcessAttribute, MelonPriorityAttribute, TargetFrameworkAttribute, AssemblyCompanyAttribute, AssemblyConfigurationAttribute, AssemblyFileVersionAttribute, AssemblyInformationalVersionAttribute, AssemblyProductAttribute, AssemblyTitleAttribute"
+    },
+    {
+      "Passed": true,
+      "Name": "Assembly attribute MelonProcessAttribute",
+      "Detail": "CompilationRelaxationsAttribute, RuntimeCompatibilityAttribute, DebuggableAttribute, MelonInfoAttribute, MelonProcessAttribute, MelonPriorityAttribute, TargetFrameworkAttribute, AssemblyCompanyAttribute, AssemblyConfigurationAttribute, AssemblyFileVersionAttribute, AssemblyInformationalVersionAttribute, AssemblyProductAttribute, AssemblyTitleAttribute"
+    },
+    {
+      "Passed": true,
+      "Name": "Assembly attribute MelonPriorityAttribute",
+      "Detail": "CompilationRelaxationsAttribute, RuntimeCompatibilityAttribute, DebuggableAttribute, MelonInfoAttribute, MelonProcessAttribute, MelonPriorityAttribute, TargetFrameworkAttribute, AssemblyCompanyAttribute, AssemblyConfigurationAttribute, AssemblyFileVersionAttribute, AssemblyInformationalVersionAttribute, AssemblyProductAttribute, AssemblyTitleAttribute"
+    }
+  ],
+  "passed": true
+}

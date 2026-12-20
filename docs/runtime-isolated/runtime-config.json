@@ -1,0 +1,9 @@
+﻿{
+  "enableNetworkHooks": true,
+  "enableProcessHooks": true,
+  "scanSteamWorkshop": true,
+  "workshopPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b\\workshop\\1468810",
+  "blockHighRiskOnStartup": false,
+  "blockProcessStart": false,
+  "rescanDebounceMilliseconds": 1800
+}

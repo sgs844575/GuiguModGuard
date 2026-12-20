@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GuiguModGuard.Core/GuiguModGuard.Core.csproj" />
+    <Project Path="src/GuiguModGuard.Runtime/GuiguModGuard.Runtime.csproj" />
+    <Project Path="src/GuiguModGuard.Desktop/GuiguModGuard.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GuiguModGuard.Tests/GuiguModGuard.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/VerifyRuntimeMetadata/VerifyRuntimeMetadata.csproj" />
+  </Folder>
+</Solution>
