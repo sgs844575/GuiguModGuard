@@ -1,5 +1,7 @@
 # 鬼谷八荒 MOD 安全检测器（GuiguModGuard）
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
 面向《鬼谷八荒》的本地 MOD 安全检测工具，包含 **WPF 桌面端** 和 **MelonLoader 游戏内 MOD**。用于对下载的 MOD 进行静态病毒/风险线索检测、联网行为检测、Windows Defender 复核，以及游戏启动和 MOD 重载时的自动扫描。
 
 > 本项目只读取和分析 MOD 文件，不会通过 `Assembly.Load` 执行可疑程序集，也不会自动删除、隔离或上传 MOD。静态检测和运行时钩子都不能证明一个 MOD 绝对安全，请结合来源可信度、Defender 和人工复核。
@@ -455,4 +457,9 @@ ModGuardDesktop
 
 ## 许可证
 
-本项目暂未指定开源许可证。在添加 `LICENSE` 文件前，默认版权保留；如需开源复用，请先联系作者明确许可范围。
+本项目采用 [GNU General Public License v3.0](LICENSE)。
+
+- 作者：逆流无邪
+- 版权：`Copyright (C) 2026 逆流无邪`
+
+你可以在遵守 GPLv3 条款的前提下自由使用、修改和分发本项目。发布基于本项目的衍生版本时，需要保留版权与许可声明，并以相同或兼容的 GPL 条款公开对应源码。

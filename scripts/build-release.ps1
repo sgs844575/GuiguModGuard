@@ -40,6 +40,7 @@ $RuntimeOutput = Join-Path $Root "src\GuiguModGuard.Runtime\bin\$Configuration\n
 Copy-Item -Path (Join-Path $RuntimeOutput "*.dll") -Destination $RuntimeModDirectory
 
 Copy-Item -LiteralPath (Join-Path $Root "README.md") -Destination $PackageDirectory
+Copy-Item -LiteralPath (Join-Path $Root "LICENSE") -Destination $PackageDirectory
 Copy-Item -LiteralPath (Join-Path $Root "docs") -Destination $PackageDirectory -Recurse
 
 Write-Host "==> Write checksums"
