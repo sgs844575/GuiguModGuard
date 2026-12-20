@@ -16,6 +16,7 @@ $stage = Join-Path ([System.IO.Path]::GetTempPath()) ("GuiguModGuardRuntimeTest-
 $evidence = Join-Path $ProjectRoot "release\runtime-isolated"
 New-Item -ItemType Directory -Path $stage -Force | Out-Null
 New-Item -ItemType Directory -Path $evidence -Force | Out-Null
+Get-ChildItem -LiteralPath $evidence -File | Remove-Item -Force
 
 function Copy-Evidence {
     param([string]$SourceDirectory)
@@ -84,6 +85,13 @@ try {
     Copy-Item -LiteralPath (Join-Path $ProjectRoot "tools\RuntimeProbeMod\bin\Release\net472\GuiguModGuard.RuntimeProbe.dll") `
         -Destination (Join-Path $stage "Mods\GuiguModGuard.RuntimeProbe.dll") -Force
 
+    $officialBaseMod = Join-Path $GameRoot "Mods\GGBH_MOD.dll"
+    if (-not (Test-Path -LiteralPath $officialBaseMod)) {
+        throw "Official base MOD not found: $officialBaseMod"
+    }
+    Copy-Item -LiteralPath $officialBaseMod -Destination (Join-Path $stage "Mods\GGBH_MOD.dll") -Force
+    Write-Host "Including official base MOD GGBH_MOD.dll; other MODs may depend on it."
+
     New-Item -ItemType Junction -Path (Join-Path $stage "guigubahuang_Data") -Target (Join-Path $GameRoot "guigubahuang_Data") | Out-Null
     New-Item -ItemType Junction -Path (Join-Path $stage "Mod") -Target (Join-Path $GameRoot "Mod") | Out-Null
 
@@ -150,11 +158,12 @@ try {
         reloadDetectedWorkshop = $reload.Contains("Workshop 987654321")
         networkHookEvent = $networkEventFound
         hooksInstalledEvent = $hooksInstalledEvent
-        noThirdPartyModLoaded = -not $logText.Contains("GGBH_MOD")
+        officialBaseModLoaded = $logText.Contains("GGBH_MOD")
     }
     $summary = [ordered]@{
         stage = $stage
         processId = $process.Id
+        officialBaseModIncluded = $true
         checks = $checks
         passed = $checks.Values -notcontains $false
     }

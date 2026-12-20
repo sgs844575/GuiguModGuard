@@ -102,24 +102,25 @@ dotnet run --project .\tools\VerifyRuntimeMetadata\VerifyRuntimeMetadata.csproj 
 
 ## 隔离游戏内运行时验证
 
-使用 `scripts\test-runtime-isolated.ps1` 在临时目录创建隔离游戏副本，只加载：
+使用 `scripts\test-runtime-isolated.ps1` 在临时目录创建隔离游戏副本，加载：
 
 - ModGuard 运行时；
+- 官方基础 MOD `GGBH_MOD.dll`，因为其他 MOD 可能依赖它；
 - 一个无害的 `RuntimeProbe`，发送 `https://example.invalid/modguard-runtime-probe`；
-- 不复制或加载现有第三方 MOD。
+- 不复制其他第三方 MOD。
 
 结果：**9 项检查全部通过**。
 
-- MelonLoader 实际加载 2 个 MOD；
-- Startup 扫描：15 个包/文件，0 高危，2 中危，2 低危，13 条自身信任记录；
+- MelonLoader 实际加载 3 个 MOD；
+- Startup 扫描：16 个包/文件，0 高危，5 中危，2 低危，13 条自身信任记录；
 - 游戏根目录之外的创意工坊 `Workshop 123456789` 被纳入 Startup 扫描；
 - 新增 `Mods\ReloadProbe\reload-probe.txt` 后自动触发 Reload 扫描；
 - 新增创意工坊作品 `Workshop 987654321` 后自动触发 Reload 扫描；
-- Reload 扫描：17 个包/文件，检测到 `reload.invalid` 和 `workshop.invalid`；
-- 安装 98 个网络/进程钩子；
+- Reload 扫描：18 个包/文件，检测到 `reload.invalid` 和 `workshop.invalid`；
+- 安装网络/进程钩子；
 - `UnityWebRequest.Get` 调用产生 `network_api` 事件；
 - JSONL 每行一个完整对象，桌面端可直接解析；
-- 日志确认未加载 `GGBH_MOD`。
+- 日志确认按预期加载 `GGBH_MOD`。
 
 证据目录：`docs\runtime-isolated`
 
@@ -131,10 +132,32 @@ dotnet run --project .\tools\VerifyRuntimeMetadata\VerifyRuntimeMetadata.csproj 
 
 测试结束后已关闭隔离游戏并删除临时副本。
 
+## 启动闪退回归验证
+
+复现结果：
+
+- 仅加载官方基础 MOD `GGBH_MOD.dll` 与 ModGuard 依赖时，游戏可正常运行；
+- 同时加载官方基础 MOD `GGBH_MOD.dll` 和 ModGuard 时，游戏在钩子安装阶段以 `0xC0000005` 崩溃；
+- 即使关闭全部网络/进程钩子仍会崩溃，说明问题来自钩子安装前的全程序集反射枚举，而不是钩子本身。
+
+根因：`NetworkInstrumentation.Install` 使用 `Assembly.GetTypes()` 和全量 `GetMethods()` 遍历已加载程序集。在 IL2CPP/MelonLoader 与官方基础 MOD 同时加载时，该反射操作会触发 Mono 原生访问冲突。
+
+修复：
+
+- 全部钩子关闭时立即返回，不做任何反射枚举；
+- 改为按已知类型名只查找 UnityWebRequest、HttpClient、WebClient、HttpWebRequest、WebRequest、Socket、TcpClient、UdpClient、Dns 和 Process；
+- 只反射这些目标类型的方法，不再遍历其他程序集中的全部类型。
+
+修复后，在隔离副本中同时加载 `GGBH_MOD.dll`、ModGuard、默认网络/进程钩子和创意工坊测试内容，游戏持续运行超过 35 秒，未再出现 `0xC0000005` 崩溃；启动扫描、Reload 扫描和网络事件均正常。
+
+正式目录验证：安装修复版后实际启动游戏，持续运行 40 秒，`GGBH_MOD.dll` 与 ModGuard 同时正常加载，未再闪退。
+
+`System.Net.HttpWebRequest.GetRequestStream`、`System.Net.WebRequest.GetRequestStream` 和 `System.Net.WebRequest.GetResponse` 仍可能输出 Harmony IL Compile Error 警告。这些方法无法安装钩子，会被跳过，不影响游戏启动和其余检测功能。
+
 ## 运行时 MOD 验证边界
 
 - 游戏内插件已针对安装的 MelonLoader 0.5.4 程序集编译成功；
 - 目标框架为 `.NET Framework 4.7.2`，与现有已加载 MOD 一致；
 - 已在隔离副本中实际验证 Unity/IL2CPP 加载、启动扫描、文件监视重扫和网络钩子；
-- 未启动正式游戏目录，以避免执行其中已有的第三方 MOD；
-- 正式目录首次启动后仍应检查 `MelonLoader\Logs\Latest.log` 和 `ModGuardReports\runtime-events-*.jsonl`。
+- 修复后已在正式目录实际启动游戏并稳定运行 40 秒；
+- 正式目录启动后仍应检查 `MelonLoader\Logs\Latest.log` 和 `ModGuardReports\runtime-events-*.jsonl`。

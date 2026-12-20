@@ -12,56 +12,81 @@ internal static class NetworkInstrumentation
         RegexOptions.IgnoreCase | RegexOptions.Compiled,
         TimeSpan.FromMilliseconds(200));
 
-    private static readonly HashSet<string> NetworkMethodNames = new(StringComparer.Ordinal)
+    private sealed class TargetSpec
     {
-        "Begin", "SendWebRequest", "Get", "Post", "Put", "Delete", "Head", "SendAsync", "GetAsync", "PostAsync", "PutAsync", "DeleteAsync",
-        "PatchAsync", "DownloadString", "DownloadData", "DownloadFile", "UploadString", "UploadData",
-        "UploadFile", "OpenRead", "GetResponse", "GetRequestStream", "Create", "GetStream", "Send",
-        "Receive", "SendTo", "ReceiveFrom", "GetHostEntry", "GetHostAddresses", "Resolve",
-        "BeginGetHostEntry", "BeginGetHostAddresses"
+        public TargetSpec(string typeName, string[] methods, bool isProcess = false)
+        {
+            TypeName = typeName;
+            Methods = methods;
+            IsProcess = isProcess;
+        }
+
+        public string TypeName { get; }
+        public string[] Methods { get; }
+        public bool IsProcess { get; }
+    }
+
+    private static readonly TargetSpec[] Targets =
+    {
+        new("UnityEngine.Networking.UnityWebRequest",
+            new[] { "Begin", "SendWebRequest", "Get", "Post", "Put", "Delete", "Head" }),
+        new("System.Net.Http.HttpClient",
+            new[] { "SendAsync", "GetAsync", "PostAsync", "PutAsync", "DeleteAsync", "PatchAsync" }),
+        new("System.Net.WebClient",
+            new[] { "DownloadString", "DownloadData", "DownloadFile", "UploadString", "UploadData", "UploadFile", "OpenRead" }),
+        new("System.Net.HttpWebRequest", new[] { "GetRequestStream", "GetResponse" }),
+        new("System.Net.WebRequest", new[] { "Create", "GetRequestStream", "GetResponse" }),
+        new("System.Net.Sockets.Socket", new[] { "Send", "Receive", "SendTo", "ReceiveFrom", "SendAsync" }),
+        new("System.Net.Sockets.TcpClient", new[] { "GetStream" }),
+        new("System.Net.Sockets.UdpClient", new[] { "Send", "Receive", "SendAsync" }),
+        new("System.Net.Dns",
+            new[] { "GetHostEntry", "GetHostAddresses", "Resolve", "BeginGetHostEntry", "BeginGetHostAddresses" }),
+        new("System.Diagnostics.Process", new[] { "Start" }, true)
     };
 
     public static void Install(global::HarmonyLib.Harmony? harmony, HashSet<string> installed, bool networkHooks, bool processHooks,
         bool blockProcessStart, string eventPath)
     {
-        if (harmony == null)
+        if (harmony == null || (!networkHooks && !processHooks))
         {
             return;
         }
 
         _blockProcessStart = blockProcessStart;
         _eventPath = eventPath;
+        // Avoid GetTypes()/GetMethods() across every loaded assembly. Some IL2CPP interop
+        // types can crash Mono during broad reflection when other MODs are present.
         foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
         {
-            Type[] types;
-            try
+            foreach (var target in Targets)
             {
-                types = assembly.GetTypes();
-            }
-            catch (ReflectionTypeLoadException ex)
-            {
-                types = ex.Types.Where(type => type != null).Cast<Type>().ToArray();
-            }
-            catch (Exception ex) when (ex is System.TypeLoadException or FileLoadException or BadImageFormatException)
-            {
-                continue;
-            }
-
-            foreach (var type in types)
-            {
-                foreach (var method in type.GetMethods(BindingFlags.Public | BindingFlags.NonPublic |
-                                                       BindingFlags.Instance | BindingFlags.Static |
-                                                       BindingFlags.DeclaredOnly))
+                if (target.IsProcess ? !processHooks : !networkHooks)
                 {
-                    if (method.IsGenericMethodDefinition || method.ContainsGenericParameters)
-                    {
-                        continue;
-                    }
+                    continue;
+                }
 
-                    var isNetwork = networkHooks && IsNetworkMethod(type, method);
-                    var isProcess = processHooks && type.FullName?.EndsWith(".Diagnostics.Process", StringComparison.Ordinal) == true &&
-                                    method.Name == "Start";
-                    if (!isNetwork && !isProcess)
+                Type? type;
+                try
+                {
+                    type = assembly.GetType(target.TypeName, throwOnError: false);
+                }
+                catch (Exception ex) when (ex is System.TypeLoadException or FileLoadException or BadImageFormatException)
+                {
+                    continue;
+                }
+
+                if (type == null)
+                {
+                    continue;
+                }
+
+                var methods = type.GetMethods(BindingFlags.Public | BindingFlags.NonPublic |
+                                               BindingFlags.Instance | BindingFlags.Static |
+                                               BindingFlags.DeclaredOnly);
+                foreach (var method in methods)
+                {
+                    if (!target.Methods.Contains(method.Name) ||
+                        method.IsGenericMethodDefinition || method.ContainsGenericParameters)
                     {
                         continue;
                     }
@@ -74,7 +99,7 @@ internal static class NetworkInstrumentation
 
                     try
                     {
-                        var prefix = isProcess
+                        var prefix = target.IsProcess
                             ? new HarmonyMethod(typeof(NetworkInstrumentation).GetMethod(nameof(ProcessStartPrefix),
                                 BindingFlags.NonPublic | BindingFlags.Static))
                             : new HarmonyMethod(typeof(NetworkInstrumentation).GetMethod(
@@ -85,7 +110,7 @@ internal static class NetworkInstrumentation
                         {
                             type = type.FullName,
                             method = method.Name,
-                            kind = isProcess ? "process" : "network"
+                            kind = target.IsProcess ? "process" : "network"
                         });
                     }
                     catch (Exception ex)
@@ -101,21 +126,6 @@ internal static class NetworkInstrumentation
 
     private static bool _blockProcessStart;
     private static string _eventPath = string.Empty;
-
-    private static bool IsNetworkMethod(Type type, MethodInfo method)
-    {
-        var name = type.FullName ?? string.Empty;
-        var networkType = name.Contains("UnityEngine.Networking.UnityWebRequest", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.Http.HttpClient", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.WebClient", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.HttpWebRequest", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.WebRequest", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.Sockets.Socket", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.Sockets.TcpClient", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.Sockets.UdpClient", StringComparison.Ordinal) ||
-                          name.Contains("System.Net.Dns", StringComparison.Ordinal);
-        return networkType && NetworkMethodNames.Contains(method.Name);
-    }
 
     private static void NetworkStaticPrefix(object[] __args, MethodBase __originalMethod)
     {

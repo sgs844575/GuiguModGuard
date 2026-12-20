@@ -358,13 +358,15 @@ powershell.exe -ExecutionPolicy Bypass -File .\scripts\build-release.ps1 `
 
 - 自动化测试：**21/21 通过**；
 - 隔离游戏运行时检查：**9/9 通过**；
+- 官方基础 `GGBH_MOD.dll` 同时加载回归：**通过，未再出现启动闪退**；
+- 正式目录启动验证：**持续运行 40 秒正常**；
 - 运行时元数据检查：**23/23 通过**。
 
 详细记录见 [docs/TESTING.md](docs/TESTING.md)。
 
 ### 隔离运行时验证
 
-如果不希望直接加载现有第三方 MOD，可运行：
+如果不希望直接加载其他第三方 MOD，可运行：
 
 ```powershell
 dotnet build .\tools\RuntimeProbeMod\RuntimeProbeMod.csproj -c Release `
@@ -373,15 +375,22 @@ dotnet build .\tools\RuntimeProbeMod\RuntimeProbeMod.csproj -c Release `
 powershell.exe -ExecutionPolicy Bypass -File .\scripts\test-runtime-isolated.ps1 -KeepStage
 ```
 
-脚本会在临时目录创建隔离游戏副本，只加载 ModGuard 和一个无害的 `example.invalid` 网络探针，验证：
+脚本会在临时目录创建隔离游戏副本，加载：
+
+- ModGuard 运行时；
+- 官方基础 MOD `GGBH_MOD.dll`，因为其他 MOD 可能依赖它；
+- 一个无害的 `RuntimeProbe`，发送 `https://example.invalid/modguard-runtime-probe`；
+- 不复制其他第三方 MOD。
+
+验证：
 
 - 启动扫描；
 - 游戏目录和 Steam 创意工坊作品新增时的重扫；
 - 网络/进程钩子安装；
 - JSONL 事件完整性；
-- 未加载现有第三方 MOD。
+- 官方基础 MOD 与 ModGuard 同时加载时的启动兼容性。
 
-证据写入 `release\runtime-isolated`，不会执行正式目录中的第三方 MOD。
+证据写入 `release\runtime-isolated`。该测试不会在正式目录中启动游戏，也不会加载其他第三方 MOD。
 
 ## 安全说明与限制
 
@@ -392,7 +401,7 @@ powershell.exe -ExecutionPolicy Bypass -File .\scripts\test-runtime-isolated.ps1
 - Defender 可能受系统排除项、定义更新和权限影响；
 - 不要用本工具替代专业杀毒软件、防火墙和最小权限原则；
 - 构建/安装过程不会执行任何已下载 MOD；
-- 隔离运行时验证只加载 ModGuard 和无害探针。
+- 隔离运行时验证会加载 ModGuard、官方基础 MOD `GGBH_MOD.dll` 和无害探针，但不会加载其他第三方 MOD。
 
 ## 常见问题
 

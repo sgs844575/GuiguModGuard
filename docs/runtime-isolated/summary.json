@@ -1,6 +1,7 @@
 {
-    "stage":  "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f795d263c51b4fbc80ecf4960273578b",
-    "processId":  9004,
+    "stage":  "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5",
+    "processId":  9416,
+    "officialBaseModIncluded":  true,
     "checks":  {
                    "startupReport":  true,
                    "reloadReport":  true,
@@ -10,7 +11,7 @@
                    "reloadDetectedWorkshop":  true,
                    "networkHookEvent":  true,
                    "hooksInstalledEvent":  true,
-                   "noThirdPartyModLoaded":  true
+                   "officialBaseModLoaded":  true
                },
     "passed":  true
 }
