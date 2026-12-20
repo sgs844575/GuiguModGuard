@@ -1,7 +1,7 @@
 using MelonLoader;
 using UnityEngine.Networking;
 
-[assembly: MelonInfo(typeof(global::GuiguModGuard.RuntimeProbe.ProbeMod), "ModGuard Runtime Probe", "1.0.0", "Local Test")]
+[assembly: MelonInfo(typeof(global::GuiguModGuard.RuntimeProbe.ProbeMod), "ModGuard Runtime Probe", "1.0.1", "Local Test")]
 [assembly: MelonProcess("guigubahuang.exe")]
 [assembly: MelonPriority(1000)]
 

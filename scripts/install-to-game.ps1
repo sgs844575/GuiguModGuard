@@ -6,7 +6,7 @@
 
 $ErrorActionPreference = "Stop"
 if ([string]::IsNullOrWhiteSpace($PackageRoot)) {
-    $PackageRoot = Join-Path (Split-Path -Parent $PSScriptRoot) "release\GuiguModGuard-1.0.0-win-x64"
+    $PackageRoot = Join-Path (Split-Path -Parent $PSScriptRoot) "release\GuiguModGuard-1.0.1-win-x64"
 }
 
 $gameExe = Join-Path $GameRoot "guigubahuang.exe"
@@ -29,7 +29,7 @@ if (Test-Path -LiteralPath $desktopTarget) {
     Write-Host "Existing desktop backed up: $backup"
 }
 Copy-Item -LiteralPath $PackageRoot -Destination $desktopTarget -Recurse
-Set-Content -LiteralPath (Join-Path $desktopTarget ".modguard-desktop") -Value "GuiguModGuard 1.0.0" -Encoding UTF8
+Set-Content -LiteralPath (Join-Path $desktopTarget ".modguard-desktop") -Value "GuiguModGuard 1.0.1" -Encoding UTF8
 
 $modsDirectory = Join-Path $GameRoot "Mods"
 $librariesDirectory = Join-Path $GameRoot "UserLibs"

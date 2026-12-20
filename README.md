@@ -75,11 +75,11 @@ cd GuiguModGuard
 
 ```text
 release/
-├─ GuiguModGuard-1.0.0-win-x64/
-└─ GuiguModGuard-1.0.0-win-x64.zip
+├─ GuiguModGuard-1.0.1-win-x64/
+└─ GuiguModGuard-1.0.1-win-x64.zip
 ```
 
-将 `GuiguModGuard-1.0.0-win-x64` 文件夹放到任意位置，然后运行：
+将 `GuiguModGuard-1.0.1-win-x64` 文件夹放到任意位置，然后运行：
 
 ```text
 GuiguModGuard.Desktop.exe

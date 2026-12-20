@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "scanId": "9bb02bdc58ee4d00a7e3bfec2373949b",
-  "engineVersion": "1.0.0",
+  "scanId": "66c9d8e9b4d14275a94ced26d1bc7267",
+  "engineVersion": "1.0.1",
   "trigger": 1,
-  "startedAtUtc": "2026-12-20T07:50:35.0293726+00:00",
-  "completedAtUtc": "2026-12-20T07:50:37.9264022+00:00",
-  "gameRoot": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5",
+  "startedAtUtc": "2026-12-20T08:03:43.4556709+00:00",
+  "completedAtUtc": "2026-12-20T08:03:46.5056157+00:00",
+  "gameRoot": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5",
   "roots": [
-    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods",
-    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Plugins",
-    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs",
-    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810"
+    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods",
+    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Plugins",
+    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs",
+    "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810"
   ],
   "packages": [
     {
       "name": "GGBH_MOD.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
       "rootKind": "Mods",
       "totalBytes": 8192,
       "fingerprint": "83E0B0B2743F1CF4F0A2505B66AA8E103B39EDE6C68BEE51B56E0B6682264D5F",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
           "relativePath": "Mods\\GGBH_MOD.dll\\",
           "length": 8192,
           "sha256": "D7ED43085F3F5FFD2FED441CC5468C2084402F320F407BD52768E7F08C43DDFA",
@@ -42,12 +42,12 @@
               "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
               "severity": 2,
               "category": 5,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
               "relativePath": "Mods\\GGBH_MOD.dll\\",
               "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
               "evidence": "System.Reflection.Assembly.LoadFrom",
               "offset": null,
-              "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+              "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
             },
             {
               "ruleId": "DYNAMIC_LOADING",
@@ -55,12 +55,12 @@
               "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
               "severity": 2,
               "category": 5,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
               "relativePath": "Mods\\GGBH_MOD.dll\\",
               "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
               "evidence": "System.Reflection.Assembly.GetType",
               "offset": null,
-              "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+              "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
             },
             {
               "ruleId": "DYNAMIC_LOADING",
@@ -68,12 +68,12 @@
               "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
               "severity": 2,
               "category": 5,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
               "relativePath": "Mods\\GGBH_MOD.dll\\",
               "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
               "evidence": "System.Reflection.Assembly.CreateInstance",
               "offset": null,
-              "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+              "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
             }
           ]
         }
@@ -85,12 +85,12 @@
           "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
           "severity": 2,
           "category": 5,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
           "relativePath": "Mods\\GGBH_MOD.dll\\",
           "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
           "evidence": "System.Reflection.Assembly.LoadFrom",
           "offset": null,
-          "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+          "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
         },
         {
           "ruleId": "DYNAMIC_LOADING",
@@ -98,12 +98,12 @@
           "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
           "severity": 2,
           "category": 5,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
           "relativePath": "Mods\\GGBH_MOD.dll\\",
           "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
           "evidence": "System.Reflection.Assembly.GetType",
           "offset": null,
-          "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+          "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
         },
         {
           "ruleId": "DYNAMIC_LOADING",
@@ -111,33 +111,33 @@
           "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
           "severity": 2,
           "category": 5,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
           "relativePath": "Mods\\GGBH_MOD.dll\\",
           "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
           "evidence": "System.Reflection.Assembly.CreateInstance",
           "offset": null,
-          "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+          "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
         }
       ],
       "trustedHash": false
     },
     {
       "name": "GuiguModGuard.Runtime.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll",
       "rootKind": "Mods",
       "totalBytes": 35840,
-      "fingerprint": "509E04757DDC68BC6C1B8371588E686BDD4DD8ECF9C28C0D69BC87AFFB092147",
+      "fingerprint": "29EE781F61DE267890749274E697F7A3599F533D6BEA82735DF15C20CADCC3EE",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll",
           "relativePath": "Mods\\GuiguModGuard.Runtime.dll\\",
           "length": 35840,
-          "sha256": "DD1D1FFE8A73C1C83683500DD467308F8DF63AE48D1AE30F5A7946C865E4BA9D",
+          "sha256": "517A2A1BA146FFB12E56CC517BF218D27936CE6E8A68E1B0F85B41C8A8E279A8",
           "isManagedAssembly": true,
           "isPeImage": true,
           "isArchive": false,
           "assemblyName": "GuiguModGuard.Runtime",
-          "assemblyVersion": "1.0.0.0",
+          "assemblyVersion": "1.0.1.0",
           "hashAllowlisted": true,
           "hashDenylisted": false,
           "scanned": true,
@@ -150,12 +150,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll",
               "relativePath": "Mods\\GuiguModGuard.Runtime.dll\\",
               "member": null,
-              "evidence": "DD1D1FFE8A73C1C83683500DD467308F8DF63AE48D1AE30F5A7946C865E4BA9D",
+              "evidence": "517A2A1BA146FFB12E56CC517BF218D27936CE6E8A68E1B0F85B41C8A8E279A8",
               "offset": null,
-              "location": "Mods\\GuiguModGuard.Runtime.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll)"
+              "location": "Mods\\GuiguModGuard.Runtime.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll)"
             }
           ]
         }
@@ -167,25 +167,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll",
           "relativePath": "Mods\\GuiguModGuard.Runtime.dll\\",
           "member": null,
-          "evidence": "DD1D1FFE8A73C1C83683500DD467308F8DF63AE48D1AE30F5A7946C865E4BA9D",
+          "evidence": "517A2A1BA146FFB12E56CC517BF218D27936CE6E8A68E1B0F85B41C8A8E279A8",
           "offset": null,
-          "location": "Mods\\GuiguModGuard.Runtime.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll)"
+          "location": "Mods\\GuiguModGuard.Runtime.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "GuiguModGuard.RuntimeProbe.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
       "rootKind": "Mods",
       "totalBytes": 5120,
       "fingerprint": "17B8BBFE610B2144D4564AF8F5626AE54BB1C48D5AD6D1131BC3ADFA8F2D6332",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
           "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
           "length": 5120,
           "sha256": "C967D811855C9F64A336829F8FB8876428AB9326AE6919325C44BFD7C2089F48",
@@ -209,12 +209,12 @@
               "description": "方法包含 HTTP/HTTPS 字符串，可能在运行时联网。",
               "severity": 1,
               "category": 2,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
               "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
               "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
               "evidence": "https://example.invalid/modguard-runtime-probe",
               "offset": null,
-              "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+              "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
             },
             {
               "ruleId": "NETWORK_API_CALL",
@@ -222,12 +222,12 @@
               "description": "MOD 调用了 HTTP、Socket、DNS 或 UnityWebRequest 等联网 API。",
               "severity": 2,
               "category": 2,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
               "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
               "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
               "evidence": "UnityEngine.Networking.UnityWebRequest.Get",
               "offset": null,
-              "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+              "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
             },
             {
               "ruleId": "NETWORK_API_CALL",
@@ -235,12 +235,12 @@
               "description": "MOD 调用了 HTTP、Socket、DNS 或 UnityWebRequest 等联网 API。",
               "severity": 2,
               "category": 2,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
               "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
               "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
               "evidence": "UnityEngine.Networking.UnityWebRequest.SendWebRequest",
               "offset": null,
-              "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+              "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
             }
           ]
         }
@@ -252,12 +252,12 @@
           "description": "方法包含 HTTP/HTTPS 字符串，可能在运行时联网。",
           "severity": 1,
           "category": 2,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
           "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
           "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
           "evidence": "https://example.invalid/modguard-runtime-probe",
           "offset": null,
-          "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+          "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
         },
         {
           "ruleId": "NETWORK_API_CALL",
@@ -265,12 +265,12 @@
           "description": "MOD 调用了 HTTP、Socket、DNS 或 UnityWebRequest 等联网 API。",
           "severity": 2,
           "category": 2,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
           "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
           "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
           "evidence": "UnityEngine.Networking.UnityWebRequest.Get",
           "offset": null,
-          "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+          "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
         },
         {
           "ruleId": "NETWORK_API_CALL",
@@ -278,33 +278,33 @@
           "description": "MOD 调用了 HTTP、Socket、DNS 或 UnityWebRequest 等联网 API。",
           "severity": 2,
           "category": 2,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
           "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
           "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
           "evidence": "UnityEngine.Networking.UnityWebRequest.SendWebRequest",
           "offset": null,
-          "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+          "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
         }
       ],
       "trustedHash": false
     },
     {
       "name": "GuiguModGuard.Core.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll",
       "rootKind": "UserLibs",
       "totalBytes": 86528,
-      "fingerprint": "ACAE45B59BD1E81CF487FC31D79EFBAB10BFA8238ACA16AEC4AB6014D5BD23F3",
+      "fingerprint": "8C2C03BAAE1B26E127E97A6E7A7CD0BE35AAB766D8CC0ABFF026D54208D29BEA",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll",
           "relativePath": "UserLibs\\GuiguModGuard.Core.dll\\",
           "length": 86528,
-          "sha256": "909C38E08F1DA007A8E95828D35737120D77490D588F1471C89500D1C53C7C7F",
+          "sha256": "A2EC57C990C5B241EF354346E4B05D376974F371D2CBC3D77894884AAED3AAD2",
           "isManagedAssembly": true,
           "isPeImage": true,
           "isArchive": false,
           "assemblyName": "GuiguModGuard.Core",
-          "assemblyVersion": "1.0.0.0",
+          "assemblyVersion": "1.0.1.0",
           "hashAllowlisted": true,
           "hashDenylisted": false,
           "scanned": true,
@@ -317,12 +317,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll",
               "relativePath": "UserLibs\\GuiguModGuard.Core.dll\\",
               "member": null,
-              "evidence": "909C38E08F1DA007A8E95828D35737120D77490D588F1471C89500D1C53C7C7F",
+              "evidence": "A2EC57C990C5B241EF354346E4B05D376974F371D2CBC3D77894884AAED3AAD2",
               "offset": null,
-              "location": "UserLibs\\GuiguModGuard.Core.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll)"
+              "location": "UserLibs\\GuiguModGuard.Core.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll)"
             }
           ]
         }
@@ -334,25 +334,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll",
           "relativePath": "UserLibs\\GuiguModGuard.Core.dll\\",
           "member": null,
-          "evidence": "909C38E08F1DA007A8E95828D35737120D77490D588F1471C89500D1C53C7C7F",
+          "evidence": "A2EC57C990C5B241EF354346E4B05D376974F371D2CBC3D77894884AAED3AAD2",
           "offset": null,
-          "location": "UserLibs\\GuiguModGuard.Core.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll)"
+          "location": "UserLibs\\GuiguModGuard.Core.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "Microsoft.Bcl.AsyncInterfaces.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
       "rootKind": "UserLibs",
       "totalBytes": 26904,
       "fingerprint": "505758F4C478A988C6D068DB9528722C22010BEB106E672E4F04B1FFAC583380",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
           "relativePath": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\",
           "length": 26904,
           "sha256": "80678203BD0203A6594F4E330B22543C0DE5059382BB1C9334B7868B8F31B1BC",
@@ -373,12 +373,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
               "relativePath": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\",
               "member": null,
               "evidence": "80678203BD0203A6594F4E330B22543C0DE5059382BB1C9334B7868B8F31B1BC",
               "offset": null,
-              "location": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll)"
+              "location": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll)"
             }
           ]
         }
@@ -390,25 +390,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
           "relativePath": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\",
           "member": null,
           "evidence": "80678203BD0203A6594F4E330B22543C0DE5059382BB1C9334B7868B8F31B1BC",
           "offset": null,
-          "location": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll)"
+          "location": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Buffers.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll",
       "rootKind": "UserLibs",
       "totalBytes": 20856,
       "fingerprint": "08E23176D0899CD9153BA0E7E0DF9140C3F94640D4144EFB7408658D61EDCA14",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll",
           "relativePath": "UserLibs\\System.Buffers.dll\\",
           "length": 20856,
           "sha256": "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB",
@@ -429,12 +429,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll",
               "relativePath": "UserLibs\\System.Buffers.dll\\",
               "member": null,
               "evidence": "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB",
               "offset": null,
-              "location": "UserLibs\\System.Buffers.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll)"
+              "location": "UserLibs\\System.Buffers.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll)"
             }
           ]
         }
@@ -446,25 +446,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll",
           "relativePath": "UserLibs\\System.Buffers.dll\\",
           "member": null,
           "evidence": "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB",
           "offset": null,
-          "location": "UserLibs\\System.Buffers.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll)"
+          "location": "UserLibs\\System.Buffers.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Collections.Immutable.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll",
       "rootKind": "UserLibs",
       "totalBytes": 252696,
       "fingerprint": "85FD884AAAAF907F0171C0BB398DF7E0F0CC2CED72264E605BBB3011C1C3414A",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll",
           "relativePath": "UserLibs\\System.Collections.Immutable.dll\\",
           "length": 252696,
           "sha256": "D5EC0837BB176ABF13DCD52C658C4E84C5264F67065B9C19679B6643F7D21564",
@@ -485,12 +485,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll",
               "relativePath": "UserLibs\\System.Collections.Immutable.dll\\",
               "member": null,
               "evidence": "D5EC0837BB176ABF13DCD52C658C4E84C5264F67065B9C19679B6643F7D21564",
               "offset": null,
-              "location": "UserLibs\\System.Collections.Immutable.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll)"
+              "location": "UserLibs\\System.Collections.Immutable.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll)"
             }
           ]
         }
@@ -502,25 +502,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll",
           "relativePath": "UserLibs\\System.Collections.Immutable.dll\\",
           "member": null,
           "evidence": "D5EC0837BB176ABF13DCD52C658C4E84C5264F67065B9C19679B6643F7D21564",
           "offset": null,
-          "location": "UserLibs\\System.Collections.Immutable.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll)"
+          "location": "UserLibs\\System.Collections.Immutable.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Memory.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll",
       "rootKind": "UserLibs",
       "totalBytes": 142240,
       "fingerprint": "7D24BCFD4728E680EB5C269E9C22482C20AF738DE93218096A24E3331031F11E",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll",
           "relativePath": "UserLibs\\System.Memory.dll\\",
           "length": 142240,
           "sha256": "BF3FB84664F4097F1A8A9BC71A51DCF8CF1A905D4080A4D290DA1730866E856F",
@@ -541,12 +541,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll",
               "relativePath": "UserLibs\\System.Memory.dll\\",
               "member": null,
               "evidence": "BF3FB84664F4097F1A8A9BC71A51DCF8CF1A905D4080A4D290DA1730866E856F",
               "offset": null,
-              "location": "UserLibs\\System.Memory.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll)"
+              "location": "UserLibs\\System.Memory.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll)"
             }
           ]
         }
@@ -558,25 +558,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll",
           "relativePath": "UserLibs\\System.Memory.dll\\",
           "member": null,
           "evidence": "BF3FB84664F4097F1A8A9BC71A51DCF8CF1A905D4080A4D290DA1730866E856F",
           "offset": null,
-          "location": "UserLibs\\System.Memory.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll)"
+          "location": "UserLibs\\System.Memory.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Numerics.Vectors.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll",
       "rootKind": "UserLibs",
       "totalBytes": 115856,
       "fingerprint": "8D93920BAB4B7D5B83D635EFF77E5610D21D9AD0A62FEAB7F1DA36DD89032A7A",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll",
           "relativePath": "UserLibs\\System.Numerics.Vectors.dll\\",
           "length": 115856,
           "sha256": "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183",
@@ -597,12 +597,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll",
               "relativePath": "UserLibs\\System.Numerics.Vectors.dll\\",
               "member": null,
               "evidence": "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183",
               "offset": null,
-              "location": "UserLibs\\System.Numerics.Vectors.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll)"
+              "location": "UserLibs\\System.Numerics.Vectors.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll)"
             }
           ]
         }
@@ -614,25 +614,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll",
           "relativePath": "UserLibs\\System.Numerics.Vectors.dll\\",
           "member": null,
           "evidence": "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183",
           "offset": null,
-          "location": "UserLibs\\System.Numerics.Vectors.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll)"
+          "location": "UserLibs\\System.Numerics.Vectors.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Reflection.Metadata.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll",
       "rootKind": "UserLibs",
       "totalBytes": 487696,
       "fingerprint": "0ECEECD7D2E62D589FCC4137CF486AA7931D6BD151B2EB958CC775E259411769",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll",
           "relativePath": "UserLibs\\System.Reflection.Metadata.dll\\",
           "length": 487696,
           "sha256": "F79EA5E38AF769CBDE5D7F5E873564708941A148BB461472019E10373EA4C780",
@@ -653,12 +653,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll",
               "relativePath": "UserLibs\\System.Reflection.Metadata.dll\\",
               "member": null,
               "evidence": "F79EA5E38AF769CBDE5D7F5E873564708941A148BB461472019E10373EA4C780",
               "offset": null,
-              "location": "UserLibs\\System.Reflection.Metadata.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll)"
+              "location": "UserLibs\\System.Reflection.Metadata.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll)"
             }
           ]
         }
@@ -670,25 +670,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll",
           "relativePath": "UserLibs\\System.Reflection.Metadata.dll\\",
           "member": null,
           "evidence": "F79EA5E38AF769CBDE5D7F5E873564708941A148BB461472019E10373EA4C780",
           "offset": null,
-          "location": "UserLibs\\System.Reflection.Metadata.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll)"
+          "location": "UserLibs\\System.Reflection.Metadata.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Runtime.CompilerServices.Unsafe.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
       "rootKind": "UserLibs",
       "totalBytes": 18024,
       "fingerprint": "225564110963C1B40A53BFB1F1D83129ABAEF3E1AC2BBF266FDCC3440D632F3B",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
           "relativePath": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\",
           "length": 18024,
           "sha256": "37768488E8EF45729BC7D9A2677633C6450042975BB96516E186DA6CB9CD0DCF",
@@ -709,12 +709,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
               "relativePath": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\",
               "member": null,
               "evidence": "37768488E8EF45729BC7D9A2677633C6450042975BB96516E186DA6CB9CD0DCF",
               "offset": null,
-              "location": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll)"
+              "location": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll)"
             }
           ]
         }
@@ -726,25 +726,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
           "relativePath": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\",
           "member": null,
           "evidence": "37768488E8EF45729BC7D9A2677633C6450042975BB96516E186DA6CB9CD0DCF",
           "offset": null,
-          "location": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll)"
+          "location": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Text.Encodings.Web.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll",
       "rootKind": "UserLibs",
       "totalBytes": 79024,
       "fingerprint": "F6243F5EDD2339374C5350E9EE6E0A1413F3E21A79166DF8C808650C5FAE696D",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll",
           "relativePath": "UserLibs\\System.Text.Encodings.Web.dll\\",
           "length": 79024,
           "sha256": "E9C4F5EED186CB129C527C4B8D67D163EA2F2396E9D8B96E30B5E7C12203CE84",
@@ -765,12 +765,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll",
               "relativePath": "UserLibs\\System.Text.Encodings.Web.dll\\",
               "member": null,
               "evidence": "E9C4F5EED186CB129C527C4B8D67D163EA2F2396E9D8B96E30B5E7C12203CE84",
               "offset": null,
-              "location": "UserLibs\\System.Text.Encodings.Web.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll)"
+              "location": "UserLibs\\System.Text.Encodings.Web.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll)"
             }
           ]
         }
@@ -782,25 +782,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll",
           "relativePath": "UserLibs\\System.Text.Encodings.Web.dll\\",
           "member": null,
           "evidence": "E9C4F5EED186CB129C527C4B8D67D163EA2F2396E9D8B96E30B5E7C12203CE84",
           "offset": null,
-          "location": "UserLibs\\System.Text.Encodings.Web.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll)"
+          "location": "UserLibs\\System.Text.Encodings.Web.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Text.Json.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll",
       "rootKind": "UserLibs",
       "totalBytes": 644888,
       "fingerprint": "34C86621979DB34D562B56F81ED964220F94E3A079E5FED4748C4E2FC0E90665",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll",
           "relativePath": "UserLibs\\System.Text.Json.dll\\",
           "length": 644888,
           "sha256": "86C3F263AE9B4469AB1266C80471087082447EB4A38E6B97BF5E84DE15C07A1D",
@@ -821,12 +821,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll",
               "relativePath": "UserLibs\\System.Text.Json.dll\\",
               "member": null,
               "evidence": "86C3F263AE9B4469AB1266C80471087082447EB4A38E6B97BF5E84DE15C07A1D",
               "offset": null,
-              "location": "UserLibs\\System.Text.Json.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll)"
+              "location": "UserLibs\\System.Text.Json.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll)"
             }
           ]
         }
@@ -838,25 +838,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll",
           "relativePath": "UserLibs\\System.Text.Json.dll\\",
           "member": null,
           "evidence": "86C3F263AE9B4469AB1266C80471087082447EB4A38E6B97BF5E84DE15C07A1D",
           "offset": null,
-          "location": "UserLibs\\System.Text.Json.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll)"
+          "location": "UserLibs\\System.Text.Json.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.Threading.Tasks.Extensions.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
       "rootKind": "UserLibs",
       "totalBytes": 25984,
       "fingerprint": "D3BFD3EE5DA8687AE38F5E9CD01FFC920C93B0D819149C92F2FF2A4914858EC2",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
           "relativePath": "UserLibs\\System.Threading.Tasks.Extensions.dll\\",
           "length": 25984,
           "sha256": "4F81FFD0DC7204DB75AFC35EA4291769B07C440592F28894260EEA76626A23C6",
@@ -877,12 +877,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
               "relativePath": "UserLibs\\System.Threading.Tasks.Extensions.dll\\",
               "member": null,
               "evidence": "4F81FFD0DC7204DB75AFC35EA4291769B07C440592F28894260EEA76626A23C6",
               "offset": null,
-              "location": "UserLibs\\System.Threading.Tasks.Extensions.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll)"
+              "location": "UserLibs\\System.Threading.Tasks.Extensions.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll)"
             }
           ]
         }
@@ -894,25 +894,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
           "relativePath": "UserLibs\\System.Threading.Tasks.Extensions.dll\\",
           "member": null,
           "evidence": "4F81FFD0DC7204DB75AFC35EA4291769B07C440592F28894260EEA76626A23C6",
           "offset": null,
-          "location": "UserLibs\\System.Threading.Tasks.Extensions.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll)"
+          "location": "UserLibs\\System.Threading.Tasks.Extensions.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "System.ValueTuple.dll",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll",
       "rootKind": "UserLibs",
       "totalBytes": 25232,
       "fingerprint": "66D118BFF9D79973B1A2801B7D599587681097667D496B701F9527BBC78ADFB3",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll",
           "relativePath": "UserLibs\\System.ValueTuple.dll\\",
           "length": 25232,
           "sha256": "E905D102585B22C6DF04F219AF5CBDBFA7BC165979E9788B62DF6DCC165E10F4",
@@ -933,12 +933,12 @@
               "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
               "severity": 0,
               "category": 9,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll",
               "relativePath": "UserLibs\\System.ValueTuple.dll\\",
               "member": null,
               "evidence": "E905D102585B22C6DF04F219AF5CBDBFA7BC165979E9788B62DF6DCC165E10F4",
               "offset": null,
-              "location": "UserLibs\\System.ValueTuple.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll)"
+              "location": "UserLibs\\System.ValueTuple.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll)"
             }
           ]
         }
@@ -950,25 +950,25 @@
           "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
           "severity": 0,
           "category": 9,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll",
           "relativePath": "UserLibs\\System.ValueTuple.dll\\",
           "member": null,
           "evidence": "E905D102585B22C6DF04F219AF5CBDBFA7BC165979E9788B62DF6DCC165E10F4",
           "offset": null,
-          "location": "UserLibs\\System.ValueTuple.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll)"
+          "location": "UserLibs\\System.ValueTuple.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll)"
         }
       ],
       "trustedHash": true
     },
     {
       "name": "Workshop 123456789",
-      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789",
+      "rootPath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789",
       "rootKind": "Workshop",
       "totalBytes": 38,
       "fingerprint": "6468C8DCD5DDF623E68A42D0D4BB7C54958DAA2B7BC2FFCF5F3D4C86CFE277FA",
       "files": [
         {
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
           "relativePath": "workshop\\1468810\\123456789\\workshop-mod.txt\\",
           "length": 38,
           "sha256": "5CE2FF5E526A35442766A1077F5867FB350490CD9A2CE0BC79732F9D98275C22",
@@ -991,12 +991,12 @@
               "description": "MOD 中含有网络地址，可能在运行时访问该地址。",
               "severity": 1,
               "category": 2,
-              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
+              "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
               "relativePath": "workshop\\1468810\\123456789\\workshop-mod.txt\\",
               "member": null,
               "evidence": "https://workshop.invalid/startup-probe",
               "offset": null,
-              "location": "workshop\\1468810\\123456789\\workshop-mod.txt\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt)"
+              "location": "workshop\\1468810\\123456789\\workshop-mod.txt\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt)"
             }
           ]
         }
@@ -1008,12 +1008,12 @@
           "description": "MOD 中含有网络地址，可能在运行时访问该地址。",
           "severity": 1,
           "category": 2,
-          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
+          "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
           "relativePath": "workshop\\1468810\\123456789\\workshop-mod.txt\\",
           "member": null,
           "evidence": "https://workshop.invalid/startup-probe",
           "offset": null,
-          "location": "workshop\\1468810\\123456789\\workshop-mod.txt\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt)"
+          "location": "workshop\\1468810\\123456789\\workshop-mod.txt\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt)"
         }
       ],
       "trustedHash": false
@@ -1026,12 +1026,12 @@
       "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
       "severity": 2,
       "category": 5,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
       "relativePath": "Mods\\GGBH_MOD.dll\\",
       "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
       "evidence": "System.Reflection.Assembly.LoadFrom",
       "offset": null,
-      "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+      "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
     },
     {
       "ruleId": "DYNAMIC_LOADING",
@@ -1039,12 +1039,12 @@
       "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
       "severity": 2,
       "category": 5,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
       "relativePath": "Mods\\GGBH_MOD.dll\\",
       "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
       "evidence": "System.Reflection.Assembly.GetType",
       "offset": null,
-      "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+      "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
     },
     {
       "ruleId": "DYNAMIC_LOADING",
@@ -1052,12 +1052,12 @@
       "description": "MOD 使用 Assembly.Load、AppDomain 或 Reflection.Emit，可能隐藏真实行为。",
       "severity": 2,
       "category": 5,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll",
       "relativePath": "Mods\\GGBH_MOD.dll\\",
       "member": "GGBH_MOD.ModMain::OnGameCMDMelonLoader",
       "evidence": "System.Reflection.Assembly.CreateInstance",
       "offset": null,
-      "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GGBH_MOD.dll)"
+      "location": "Mods\\GGBH_MOD.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GGBH_MOD.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1065,12 +1065,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll",
       "relativePath": "Mods\\GuiguModGuard.Runtime.dll\\",
       "member": null,
-      "evidence": "DD1D1FFE8A73C1C83683500DD467308F8DF63AE48D1AE30F5A7946C865E4BA9D",
+      "evidence": "517A2A1BA146FFB12E56CC517BF218D27936CE6E8A68E1B0F85B41C8A8E279A8",
       "offset": null,
-      "location": "Mods\\GuiguModGuard.Runtime.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.Runtime.dll)"
+      "location": "Mods\\GuiguModGuard.Runtime.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.Runtime.dll)"
     },
     {
       "ruleId": "NETWORK_IL_URL",
@@ -1078,12 +1078,12 @@
       "description": "方法包含 HTTP/HTTPS 字符串，可能在运行时联网。",
       "severity": 1,
       "category": 2,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
       "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
       "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
       "evidence": "https://example.invalid/modguard-runtime-probe",
       "offset": null,
-      "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+      "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
     },
     {
       "ruleId": "NETWORK_API_CALL",
@@ -1091,12 +1091,12 @@
       "description": "MOD 调用了 HTTP、Socket、DNS 或 UnityWebRequest 等联网 API。",
       "severity": 2,
       "category": 2,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
       "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
       "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
       "evidence": "UnityEngine.Networking.UnityWebRequest.Get",
       "offset": null,
-      "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+      "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
     },
     {
       "ruleId": "NETWORK_API_CALL",
@@ -1104,12 +1104,12 @@
       "description": "MOD 调用了 HTTP、Socket、DNS 或 UnityWebRequest 等联网 API。",
       "severity": 2,
       "category": 2,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll",
       "relativePath": "Mods\\GuiguModGuard.RuntimeProbe.dll\\",
       "member": "GuiguModGuard.RuntimeProbe.ProbeMod::OnApplicationStart",
       "evidence": "UnityEngine.Networking.UnityWebRequest.SendWebRequest",
       "offset": null,
-      "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
+      "location": "Mods\\GuiguModGuard.RuntimeProbe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\Mods\\GuiguModGuard.RuntimeProbe.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1117,12 +1117,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll",
       "relativePath": "UserLibs\\GuiguModGuard.Core.dll\\",
       "member": null,
-      "evidence": "909C38E08F1DA007A8E95828D35737120D77490D588F1471C89500D1C53C7C7F",
+      "evidence": "A2EC57C990C5B241EF354346E4B05D376974F371D2CBC3D77894884AAED3AAD2",
       "offset": null,
-      "location": "UserLibs\\GuiguModGuard.Core.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\GuiguModGuard.Core.dll)"
+      "location": "UserLibs\\GuiguModGuard.Core.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\GuiguModGuard.Core.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1130,12 +1130,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll",
       "relativePath": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\",
       "member": null,
       "evidence": "80678203BD0203A6594F4E330B22543C0DE5059382BB1C9334B7868B8F31B1BC",
       "offset": null,
-      "location": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll)"
+      "location": "UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\Microsoft.Bcl.AsyncInterfaces.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1143,12 +1143,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll",
       "relativePath": "UserLibs\\System.Buffers.dll\\",
       "member": null,
       "evidence": "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB",
       "offset": null,
-      "location": "UserLibs\\System.Buffers.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Buffers.dll)"
+      "location": "UserLibs\\System.Buffers.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Buffers.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1156,12 +1156,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll",
       "relativePath": "UserLibs\\System.Collections.Immutable.dll\\",
       "member": null,
       "evidence": "D5EC0837BB176ABF13DCD52C658C4E84C5264F67065B9C19679B6643F7D21564",
       "offset": null,
-      "location": "UserLibs\\System.Collections.Immutable.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Collections.Immutable.dll)"
+      "location": "UserLibs\\System.Collections.Immutable.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Collections.Immutable.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1169,12 +1169,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll",
       "relativePath": "UserLibs\\System.Memory.dll\\",
       "member": null,
       "evidence": "BF3FB84664F4097F1A8A9BC71A51DCF8CF1A905D4080A4D290DA1730866E856F",
       "offset": null,
-      "location": "UserLibs\\System.Memory.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Memory.dll)"
+      "location": "UserLibs\\System.Memory.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Memory.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1182,12 +1182,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll",
       "relativePath": "UserLibs\\System.Numerics.Vectors.dll\\",
       "member": null,
       "evidence": "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183",
       "offset": null,
-      "location": "UserLibs\\System.Numerics.Vectors.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Numerics.Vectors.dll)"
+      "location": "UserLibs\\System.Numerics.Vectors.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Numerics.Vectors.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1195,12 +1195,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll",
       "relativePath": "UserLibs\\System.Reflection.Metadata.dll\\",
       "member": null,
       "evidence": "F79EA5E38AF769CBDE5D7F5E873564708941A148BB461472019E10373EA4C780",
       "offset": null,
-      "location": "UserLibs\\System.Reflection.Metadata.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Reflection.Metadata.dll)"
+      "location": "UserLibs\\System.Reflection.Metadata.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Reflection.Metadata.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1208,12 +1208,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll",
       "relativePath": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\",
       "member": null,
       "evidence": "37768488E8EF45729BC7D9A2677633C6450042975BB96516E186DA6CB9CD0DCF",
       "offset": null,
-      "location": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll)"
+      "location": "UserLibs\\System.Runtime.CompilerServices.Unsafe.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Runtime.CompilerServices.Unsafe.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1221,12 +1221,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll",
       "relativePath": "UserLibs\\System.Text.Encodings.Web.dll\\",
       "member": null,
       "evidence": "E9C4F5EED186CB129C527C4B8D67D163EA2F2396E9D8B96E30B5E7C12203CE84",
       "offset": null,
-      "location": "UserLibs\\System.Text.Encodings.Web.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Encodings.Web.dll)"
+      "location": "UserLibs\\System.Text.Encodings.Web.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Encodings.Web.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1234,12 +1234,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll",
       "relativePath": "UserLibs\\System.Text.Json.dll\\",
       "member": null,
       "evidence": "86C3F263AE9B4469AB1266C80471087082447EB4A38E6B97BF5E84DE15C07A1D",
       "offset": null,
-      "location": "UserLibs\\System.Text.Json.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Text.Json.dll)"
+      "location": "UserLibs\\System.Text.Json.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Text.Json.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1247,12 +1247,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll",
       "relativePath": "UserLibs\\System.Threading.Tasks.Extensions.dll\\",
       "member": null,
       "evidence": "4F81FFD0DC7204DB75AFC35EA4291769B07C440592F28894260EEA76626A23C6",
       "offset": null,
-      "location": "UserLibs\\System.Threading.Tasks.Extensions.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.Threading.Tasks.Extensions.dll)"
+      "location": "UserLibs\\System.Threading.Tasks.Extensions.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.Threading.Tasks.Extensions.dll)"
     },
     {
       "ruleId": "HASH_ALLOWLISTED",
@@ -1260,12 +1260,12 @@
       "description": "该文件哈希由用户明确信任；常规静态行为提示已抑制，黑名单、压缩包路径和扫描错误仍会保留。",
       "severity": 0,
       "category": 9,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll",
       "relativePath": "UserLibs\\System.ValueTuple.dll\\",
       "member": null,
       "evidence": "E905D102585B22C6DF04F219AF5CBDBFA7BC165979E9788B62DF6DCC165E10F4",
       "offset": null,
-      "location": "UserLibs\\System.ValueTuple.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\UserLibs\\System.ValueTuple.dll)"
+      "location": "UserLibs\\System.ValueTuple.dll\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\UserLibs\\System.ValueTuple.dll)"
     },
     {
       "ruleId": "NETWORK_URL",
@@ -1273,12 +1273,12 @@
       "description": "MOD 中含有网络地址，可能在运行时访问该地址。",
       "severity": 1,
       "category": 2,
-      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
+      "filePath": "C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt",
       "relativePath": "workshop\\1468810\\123456789\\workshop-mod.txt\\",
       "member": null,
       "evidence": "https://workshop.invalid/startup-probe",
       "offset": null,
-      "location": "workshop\\1468810\\123456789\\workshop-mod.txt\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-7aadfb0cdafe405f96063a514513a8c5\\workshop\\1468810\\123456789\\workshop-mod.txt)"
+      "location": "workshop\\1468810\\123456789\\workshop-mod.txt\\ (C:\\Users\\SystemAdministrator\\AppData\\Local\\Temp\\GuiguModGuardRuntimeTest-f980e207efde4b13a24304670d8123c5\\workshop\\1468810\\123456789\\workshop-mod.txt)"
     }
   ],
   "messages": [
@@ -1304,7 +1304,7 @@
     "processExecutionDetected": false,
     "incomplete": false,
     "riskLevel": 2,
-    "durationMilliseconds": 2896
+    "durationMilliseconds": 3049
   },
   "verdictText": "需要人工复核联网、进程或敏感访问能力"
 }

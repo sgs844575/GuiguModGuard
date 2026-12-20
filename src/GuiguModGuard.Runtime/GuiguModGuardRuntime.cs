@@ -8,7 +8,7 @@ using GuiguModGuard.Core.Reporting;
 using GuiguModGuard.Core.Scanning;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(global::GuiguModGuard.Runtime.GuiguModGuardRuntime), "鬼谷八荒 MOD 安全检测", "1.0.0", "Local ModGuard")]
+[assembly: MelonInfo(typeof(global::GuiguModGuard.Runtime.GuiguModGuardRuntime), "鬼谷八荒 MOD 安全检测", "1.0.1", "Local ModGuard")]
 [assembly: MelonProcess("guigubahuang.exe")]
 [assembly: MelonPriority(-1000)]
 

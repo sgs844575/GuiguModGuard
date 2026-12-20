@@ -9,7 +9,7 @@ $OutputEncoding = [Console]::OutputEncoding
 $Root = Split-Path -Parent $PSScriptRoot
 $Solution = Join-Path $Root "GuiguModGuard.slnx"
 $ReleaseRoot = Join-Path $Root "release"
-$Version = "1.0.0"
+$Version = "1.0.1"
 $PackageDirectory = Join-Path $ReleaseRoot "GuiguModGuard-$Version-win-x64"
 $ArchivePath = Join-Path $ReleaseRoot "GuiguModGuard-$Version-win-x64.zip"
 

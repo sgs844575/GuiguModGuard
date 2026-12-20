@@ -73,7 +73,7 @@ try {
     New-Item -ItemType Directory -Path (Join-Path $stage "Mods") -Force | Out-Null
     New-Item -ItemType Directory -Path (Join-Path $stage "Plugins") -Force | Out-Null
     New-Item -ItemType Directory -Path (Join-Path $stage "UserLibs") -Force | Out-Null
-    $runtimeSource = Join-Path $ProjectRoot "release\GuiguModGuard-1.0.0-win-x64\RuntimeMod"
+    $runtimeSource = Join-Path $ProjectRoot "release\GuiguModGuard-1.0.1-win-x64\RuntimeMod"
     foreach ($source in Get-ChildItem -LiteralPath $runtimeSource -Filter "*.dll" -File) {
         if ($source.Name -ieq "GuiguModGuard.Runtime.dll") {
             $target = Join-Path $stage "Mods\$($source.Name)"
